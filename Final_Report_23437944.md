@@ -2,7 +2,7 @@
 **Student Name:** Eunan Ó Gallachóir  
 **Student ID:** 23437944  
 **Email:** e.ogallachoir1@universityofgalway.ie  
-**Project Repository:** https://github.com  
+**Project Repository:** https://github.com/eunangallagher/exoplanet_system_classifier
 
 ---
 
