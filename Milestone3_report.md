@@ -37,7 +37,7 @@ Two visualisations were generated via `utils.py` to evaluate the models:
 ## 4. Draft Conclusion & Next Steps
 *   **Current Best Model:** The **Balanced Neural Network (MLP v2)** is currently the best overall model. Among all models that actually detect multi-planet systems, it achieved the highest overall accuracy (**60.84%**) and the lowest number of false positives (**203**), while maintaining a solid multi-planet Recall (**0.50**) and F1-Score (**0.31**). The **Random Forest** is a very close runner-up (`59.34%` accuracy, `57.00%` balanced accuracy) and provides valuable feature interpretability.
 *   **Key Limitation:** Many "single-planet" stars in the NASA archive likely host additional smaller or wider-orbiting planets that current telescopes have not yet detected (selection bias). This introduces noisy labels into the dataset where true multi-planet stars are mislabelled as Class 0.
-*   **Next Steps for Milestone 4:** Test hyperparameter tuning (such as testing different probability thresholds or neural network layer sizes), generate confusion matrix visualisations for the final report, and prepare the 3,000-word report and 5-minute demonstration video.
+*   **Next Steps for Milestone 4:** I have started testing a gradient boost classifier. Test hyperparameter tuning (such as testing different probability thresholds or neural network layer sizes), generate confusion matrix visualisations for the final report, and prepare the 3,000-word report and 5-minute demonstration video.
 
 ---
 
